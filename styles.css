@@ -1474,10 +1474,18 @@ fieldset {
 .actstats dd small { font-size: .8rem; font-weight: 400; color: var(--ink-2); }
 .actlist { list-style: none; margin: 0; padding: 0; }
 .actlist li + li { border-top: 1px solid var(--line); }
-.actlist button { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-items: center; width: 100%; min-height: 52px; padding: 8px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.actlist button > span { grid-column: 1; }
-.actlist button > svg { grid-column: 2; grid-row: 1 / span 2; color: var(--ink-3); }
+.actlist li > button:not(.btn) { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-items: center; width: 100%; min-height: 52px; padding: 8px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.actlist li > button:not(.btn) > span { grid-column: 1; }
+.actlist li > button:not(.btn) > svg { grid-column: 2; grid-row: 1 / span 2; color: var(--ink-3); }
 .actlist .metrics { font-variant-numeric: tabular-nums; }
+.bonus-box { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+.bonus-box > p, .health-refresh > p { margin: 0; }
+.health-refresh { display: grid; gap: 6px; }
+.actlist .watchrow { display: grid; grid-template-columns: 1fr auto; column-gap: 10px; align-items: center; min-height: 52px; padding: 8px 0; }
+.actlist .watchrow p { margin: 0; }
+.actlist .watchrow .btn { white-space: normal; text-align: center; max-width: 9.5rem; border-color: var(--brand); color: var(--brand); }
+.watchpanel p { margin: 0 0 10px; }
+
 .actlist .nw { white-space: nowrap; }
 .cell-actions { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
 .cell-actions .btn { white-space: nowrap; }
