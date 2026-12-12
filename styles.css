@@ -913,6 +913,38 @@ select.input {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
+.ingredients td.swapcell {
+  text-align: right;
+  white-space: nowrap;
+  padding-left: 10px;
+}
+.ingredients .linkbtn {
+  font-size: 14px;
+}
+.pick-list {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+.pick {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 11px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.pick[aria-pressed='true'] {
+  border-color: var(--brand-strong);
+  background: var(--brand-soft);
+}
 .steps li {
   margin-bottom: 10px;
 }
@@ -970,6 +1002,23 @@ details > summary {
 }
 .table td {
   font-variant-numeric: tabular-nums;
+}
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 10px;
+}
+.table-scroll .table {
+  font-size: 13px;
+}
+.table-scroll .table th,
+.table-scroll .table td {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.table-scroll .table code {
+  font-size: 12px;
+  white-space: nowrap;
+  hyphens: none;
 }
 
 .badges {
