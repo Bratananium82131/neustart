@@ -1,5 +1,5 @@
 // Offline-Fähigkeit: alle Dateien beim Installieren speichern, danach zuerst aus dem Speicher laden
-const VERSION = 'neustart-34597419be';
+const VERSION = 'neustart-c89ab837af';
 const FILES = ["./","./app.js","./fonts/atkinson.woff2","./fonts/bricolage.woff2","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest","./styles.css"];
 
 self.addEventListener('install', (event) => {

@@ -1430,3 +1430,7 @@ fieldset {
 .actlist button > svg { grid-column: 2; grid-row: 1 / span 2; color: var(--ink-3); }
 .actlist .metrics { font-variant-numeric: tabular-nums; }
 .actlist .nw { white-space: nowrap; }
+.cell-actions { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+.cell-actions .btn { white-space: nowrap; }
+.bonus-how { margin-top: 6px; }
+.bonus-how summary { cursor: pointer; color: var(--ink-2); }
