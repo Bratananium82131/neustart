@@ -1554,3 +1554,7 @@ fieldset {
 .bonus-how { margin-top: 6px; }
 .bonus-how p + p { margin-top: 8px; }
 .bonus-how summary { cursor: pointer; color: var(--ink-2); }
+
+/* Reste im Tauschen-Blatt: Abstand zur Liste „Etwas Neues“ */
+.rest-picker { margin-bottom: 14px; }
+.app-stand { margin-top: 16px; }
