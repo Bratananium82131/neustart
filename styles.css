@@ -438,6 +438,13 @@ a {
   white-space: nowrap;
   font-size: 15px;
 }
+/* Umbrechende Chips: lange Namen (z. B. Snack-Vorschläge) laufen nicht über den Rand */
+.chips:not(.scroll) .chip {
+  white-space: normal;
+  text-align: left;
+  max-width: 100%;
+  border-radius: 20px;
+}
 .chip[aria-pressed='true'] {
   background: var(--ink);
   border-color: var(--ink);
@@ -1221,6 +1228,61 @@ details > summary {
 .entries .timeline li {
   padding-block: 8px;
 }
+.eat-actions {
+  margin-block: 10px 6px;
+}
+.eat-actions .btn {
+  flex: 1 1 140px;
+}
+.entries .plain-water .title {
+  color: var(--ink);
+}
+.entries .drink-total {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+  color: var(--ink-2);
+}
+.entries .drink-total svg {
+  color: var(--sky);
+}
+.plain-drinks .target {
+  margin-bottom: 2px;
+}
+.plain-drinks .panel {
+  margin: 8px 0 14px;
+}
+.water-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.water-steps .btn {
+  flex-direction: column;
+  gap: 0;
+  min-height: 72px;
+  padding: 8px 4px;
+  line-height: 1.25;
+  text-align: center;
+}
+.water-steps .btn .plus {
+  font-size: 20px;
+  line-height: 1;
+  color: var(--brand);
+}
+.water-steps .btn small {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+.entries .plain-water time {
+  color: var(--sky);
+  display: flex;
+  align-items: center;
+}
 
 /* ---------- Erststart ---------- */
 .onboard {
@@ -1490,4 +1552,5 @@ fieldset {
 .cell-actions { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
 .cell-actions .btn { white-space: nowrap; }
 .bonus-how { margin-top: 6px; }
+.bonus-how p + p { margin-top: 8px; }
 .bonus-how summary { cursor: pointer; color: var(--ink-2); }
