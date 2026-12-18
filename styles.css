@@ -1558,3 +1558,24 @@ fieldset {
 /* Reste im Tauschen-Blatt: Abstand zur Liste „Etwas Neues“ */
 .rest-picker { margin-bottom: 14px; }
 .app-stand { margin-top: 16px; }
+
+.meal > .rest-link,
+.timeline > li > .rest-link {
+  grid-column: 2 / -1;
+  justify-self: start;
+  margin-top: -2px;
+}
+
+/* Kalorienrechner */
+.calc-entry { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+.calc-entry .btn { flex: 1 1 auto; }
+.calc-title { margin: 8px 0; font-size: 1.1rem; }
+.calc textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid var(--line, #c9c9c9); border-radius: 10px; background: var(--card, #fff); color: inherit; resize: vertical; }
+.calc-rows { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 8px; }
+.calc-row { padding: 10px; border: 1px solid var(--line, #d4d4d4); border-radius: 10px; display: grid; gap: 6px; }
+.calc-row.unknown { border-style: dashed; }
+.calc-nums { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.calc-nums .calc-kcal { margin-left: auto; }
+.calc-g input { width: 5.5em; font: inherit; padding: 8px; border: 1px solid var(--line, #c9c9c9); border-radius: 8px; background: var(--card, #fff); color: inherit; }
+.calc-alt select { width: 100%; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--line, #c9c9c9); background: var(--card, #fff); color: inherit; }
+.calc-total { font-size: 1.1rem; margin: 6px 0; }
