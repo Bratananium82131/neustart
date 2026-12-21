@@ -864,6 +864,10 @@ select.input {
   width: 62px;
   height: 62px;
 }
+.plate.sm {
+  width: 34px;
+  height: 34px;
+}
 .plate.lg {
   width: 150px;
   height: 150px;
@@ -1579,3 +1583,25 @@ fieldset {
 .calc-g input { width: 5.5em; font: inherit; padding: 8px; border: 1px solid var(--line, #c9c9c9); border-radius: 8px; background: var(--card, #fff); color: inherit; }
 .calc-alt select { width: 100%; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--line, #c9c9c9); background: var(--card, #fff); color: inherit; }
 .calc-total { font-size: 1.1rem; margin: 6px 0; }
+
+/* Teller des Tages */
+.dayplate h3 { margin: 0 0 8px; }
+.plates-row { display: flex; gap: 12px; justify-content: space-around; align-items: flex-end; margin: 4px 0 12px; }
+.plates-row figure { margin: 0; text-align: center; }
+.plates-row figcaption { font-size: 0.8rem; color: var(--muted, #5b6b66); margin-top: 4px; }
+.sharebars { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 8px; }
+.sharebars li { display: grid; grid-template-columns: 10.5em 1fr 3.2em; align-items: center; gap: 8px; }
+.sb-label { display: flex; align-items: center; gap: 6px; font-size: 0.9rem; }
+.sb-label i { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.sb-bar { position: relative; height: 12px; border-radius: 6px; background: var(--surface-2, #e8ede9); overflow: hidden; }
+.sb-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; }
+.sb-tick { position: absolute; top: -2px; bottom: -2px; width: 3px; margin-left: -1px; background: var(--text, #14302a); opacity: 0.75; }
+.sb-val { text-align: right; font-size: 0.9rem; }
+.sb-val.viel, .sb-val.wenig { text-decoration: underline; text-underline-offset: 3px; }
+.plate-advice { margin: 6px 0; }
+.entry-parts { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+@media (max-width: 420px) { .sharebars li { grid-template-columns: 7.6em 1fr 3em; } }
+.photo-thumb { display: block; width: 100%; max-height: 220px; object-fit: cover; border-radius: 12px; margin: 8px 0; }
+.photo-result .calc-nums .calc-alt { flex: 1 1 8em; }
+.photo-result .photo-thumb { max-height: 140px; }
+.plate-line { display: flex; align-items: center; gap: 14px; margin: 8px 0; }
