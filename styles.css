@@ -1605,3 +1605,15 @@ fieldset {
 .photo-result .calc-nums .calc-alt { flex: 1 1 8em; }
 .photo-result .photo-thumb { max-height: 140px; }
 .plate-line { display: flex; align-items: center; gap: 14px; margin: 8px 0; }
+
+.entry-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.hist-day {
+  margin-block: 8px;
+}
+.hist-status {
+  display: block;
+}
